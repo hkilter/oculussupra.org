@@ -11,6 +11,18 @@
   ],
   "items": [
     {
+      "id": "https://oculussupra.org/signals/s-013-acroniss-threat-research-unit-reports-that/",
+      "url": "https://oculussupra.org/signals/s-013-acroniss-threat-research-unit-reports-that/",
+      "title": "Signal S-013 · The Models That Refused the Attack Built the Mesh That Ran It",
+      "summary": "Prosecutors in Taiwan indict two or more people for carrying out the BOSSAI intrusions into fire agencies' dispatch systems?",
+      "date_published": "2026-11-30T08:00:00.000Z",
+      "tags": [
+        "Signal",
+        "CM",
+        "Drift"
+      ]
+    },
+    {
       "id": "https://oculussupra.org/signals/s-012-workos-says-unauthorized-bulk-access-internal/",
       "url": "https://oculussupra.org/signals/s-012-workos-says-unauthorized-bulk-access-internal/",
       "title": "Signal S-012 · WorkOS Reported an Attack. Then It Reported a Benchmark.",
