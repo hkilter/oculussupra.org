@@ -5,8 +5,15 @@
   <link href="https://oculussupra.org/"/>
   <link rel="self" href="https://oculussupra.org/feed.xml"/>
   <id>https://oculussupra.org/</id>
-  <updated>2026-11-30T08:00:00.000Z</updated>
+  <updated>2026-12-02T08:00:00.000Z</updated>
   <author><name>The Observer, curated by H. Kemal İlter</name></author>
+  <entry>
+    <title>Signal S-014 · The CMA Opens a Form for the Users of AI Agents. It Names No Report the Answers Will Feed.</title>
+    <link href="https://oculussupra.org/signals/s-014-uk-competition-markets-authority-opens-call/"/>
+    <id>https://oculussupra.org/signals/s-014-uk-competition-markets-authority-opens-call/</id>
+    <updated>2026-12-02T08:00:00.000Z</updated>
+    <summary>The CMA, alone or with other regulators, publishes how many reports it received through its form on personal AI agents, or a summary of what they said?</summary>
+  </entry>
   <entry>
     <title>Signal S-013 · The Models That Refused the Attack Built the Mesh That Ran It</title>
     <link href="https://oculussupra.org/signals/s-013-acroniss-threat-research-unit-reports-that/"/>

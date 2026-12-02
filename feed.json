@@ -11,6 +11,18 @@
   ],
   "items": [
     {
+      "id": "https://oculussupra.org/signals/s-014-uk-competition-markets-authority-opens-call/",
+      "url": "https://oculussupra.org/signals/s-014-uk-competition-markets-authority-opens-call/",
+      "title": "Signal S-014 · The CMA Opens a Form for the Users of AI Agents. It Names No Report the Answers Will Feed.",
+      "summary": "The CMA, alone or with other regulators, publishes how many reports it received through its form on personal AI agents, or a summary of what they said?",
+      "date_published": "2026-12-02T08:00:00.000Z",
+      "tags": [
+        "Signal",
+        "CH",
+        "Integration"
+      ]
+    },
+    {
       "id": "https://oculussupra.org/signals/s-013-acroniss-threat-research-unit-reports-that/",
       "url": "https://oculussupra.org/signals/s-013-acroniss-threat-research-unit-reports-that/",
       "title": "Signal S-013 · The Models That Refused the Attack Built the Mesh That Ran It",
