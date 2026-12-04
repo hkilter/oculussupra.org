@@ -11,6 +11,18 @@
   ],
   "items": [
     {
+      "id": "https://oculussupra.org/signals/s-015-microsoft-threat-intelligence-reports-threat-actors/",
+      "url": "https://oculussupra.org/signals/s-015-microsoft-threat-intelligence-reports-threat-actors/",
+      "title": "Signal S-015 · Five Minutes From a GitHub Search to the Key Vault",
+      "summary": "A national cybersecurity agency of the United States, United Kingdom, Canada, Australia or New Zealand publishes an advisory that names ARTEX?",
+      "date_published": "2026-12-04T08:00:00.000Z",
+      "tags": [
+        "Signal",
+        "CM",
+        "Drift"
+      ]
+    },
+    {
       "id": "https://oculussupra.org/signals/s-014-uk-competition-markets-authority-opens-call/",
       "url": "https://oculussupra.org/signals/s-014-uk-competition-markets-authority-opens-call/",
       "title": "Signal S-014 · The CMA Opens a Form for the Users of AI Agents. It Names No Report the Answers Will Feed.",
