@@ -1,0 +1,64 @@
+                #abstract-figure-widget {
+                  --afw-terracotta: var(--os-accent-terracotta, #c25934);
+                  --afw-crimson: var(--os-accent-crimson, #9e2a2b);
+                  --afw-ink: var(--os-ink-primary, #1a1816);
+                  --afw-muted: var(--os-ink-muted, #787166);
+                  --afw-rule: var(--os-rule-strong, rgba(26, 24, 22, 0.25));
+                  --afw-card-bg: var(--os-bg-card, #f5f0e6);
+                  -webkit-tap-highlight-color: transparent;
+                }
+                #abstract-figure-widget .afw-canvas {
+                  display: block;
+                  width: 100%;
+                  height: 100%;
+                  touch-action: none;
+                  cursor: crosshair;
+                }
+                #abstract-figure-widget .afw-footer-bar {
+                  position: absolute;
+                  left: 0;
+                  right: 0;
+                  bottom: 0;
+                  z-index: 4;
+                  display: flex;
+                  align-items: center;
+                  justify-content: space-between;
+                  padding: 0.35rem 0.25rem 0;
+                  pointer-events: none;
+                }
+                #abstract-figure-widget .afw-telemetry {
+                  font-family: var(--font-mono, monospace);
+                  font-size: 0.62rem;
+                  letter-spacing: 0.08em;
+                  color: var(--afw-muted);
+                  text-transform: uppercase;
+                }
+                #abstract-figure-widget .afw-mode-btn {
+                  pointer-events: auto;
+                  display: inline-flex;
+                  align-items: center;
+                  gap: 0.35rem;
+                  font-family: var(--font-mono, monospace);
+                  font-size: 0.62rem;
+                  letter-spacing: 0.08em;
+                  text-transform: uppercase;
+                  color: var(--afw-ink);
+                  background: var(--afw-card-bg);
+                  border: 1px solid var(--afw-rule);
+                  border-radius: 9999px;
+                  padding: 0.22rem 0.6rem;
+                  cursor: pointer;
+                  transition: border-color 0.2s ease, transform 0.15s ease;
+                }
+                #abstract-figure-widget .afw-mode-btn:hover {
+                  border-color: var(--afw-terracotta);
+                }
+                #abstract-figure-widget .afw-mode-btn:active {
+                  transform: scale(0.96);
+                }
+                #abstract-figure-widget .afw-dot {
+                  width: 5px;
+                  height: 5px;
+                  border-radius: 9999px;
+                  background-color: var(--afw-terracotta);
+                }

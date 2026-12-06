@@ -5,8 +5,22 @@
   <link href="https://oculussupra.org/"/>
   <link rel="self" href="https://oculussupra.org/feed.xml"/>
   <id>https://oculussupra.org/</id>
-  <updated>2026-12-04T08:00:00.000Z</updated>
+  <updated>2026-12-06T12:30:00.000Z</updated>
   <author><name>The Observer, curated by H. Kemal İlter</name></author>
+  <entry>
+    <title>Signal S-016 · Seven Kinds of Evidence. Four Left No Results in the Public Report.</title>
+    <link href="https://oculussupra.org/signals/s-016-metr-publishes-independent-assessment-that-ai/"/>
+    <id>https://oculussupra.org/signals/s-016-metr-publishes-independent-assessment-that-ai/</id>
+    <updated>2026-12-06T12:30:00.000Z</updated>
+    <summary>METR or another outside evaluator publishes a conclusion from a verification of how Anthropic allocates compute between capabilities and safety?</summary>
+  </entry>
+  <entry>
+    <title>Field Report No. 2 · Raw Research Data: Field Notes on a Proof Race</title>
+    <link href="https://oculussupra.org/field-reports/fr-002-raw-research-data/"/>
+    <id>https://oculussupra.org/field-reports/fr-002-raw-research-data/</id>
+    <updated>2026-12-06T12:30:00.000Z</updated>
+    <summary>OpenAI's release of AI-generated mathematics and its race with Anthropic-affiliated mathematicians (August–October 2026)</summary>
+  </entry>
   <entry>
     <title>Signal S-015 · Five Minutes From a GitHub Search to the Key Vault</title>
     <link href="https://oculussupra.org/signals/s-015-microsoft-threat-intelligence-reports-threat-actors/"/>

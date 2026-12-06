@@ -11,6 +11,28 @@
   ],
   "items": [
     {
+      "id": "https://oculussupra.org/signals/s-016-metr-publishes-independent-assessment-that-ai/",
+      "url": "https://oculussupra.org/signals/s-016-metr-publishes-independent-assessment-that-ai/",
+      "title": "Signal S-016 · Seven Kinds of Evidence. Four Left No Results in the Public Report.",
+      "summary": "METR or another outside evaluator publishes a conclusion from a verification of how Anthropic allocates compute between capabilities and safety?",
+      "date_published": "2026-12-06T12:30:00.000Z",
+      "tags": [
+        "Signal",
+        "CH",
+        "Drift"
+      ]
+    },
+    {
+      "id": "https://oculussupra.org/field-reports/fr-002-raw-research-data/",
+      "url": "https://oculussupra.org/field-reports/fr-002-raw-research-data/",
+      "title": "Field Report No. 2 · Raw Research Data: Field Notes on a Proof Race",
+      "summary": "OpenAI's release of AI-generated mathematics and its race with Anthropic-affiliated mathematicians (August–October 2026)",
+      "date_published": "2026-12-06T12:30:00.000Z",
+      "tags": [
+        "Field Report"
+      ]
+    },
+    {
       "id": "https://oculussupra.org/signals/s-015-microsoft-threat-intelligence-reports-threat-actors/",
       "url": "https://oculussupra.org/signals/s-015-microsoft-threat-intelligence-reports-threat-actors/",
       "title": "Signal S-015 · Five Minutes From a GitHub Search to the Key Vault",

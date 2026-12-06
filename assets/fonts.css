@@ -1,0 +1,11 @@
+/* The site's four typefaces, served from the site itself: no request leaves for a
+   font host. Variable fonts, subsetted to Latin and Latin Extended; all under the
+   SIL Open Font License (texts in fonts/). The faces and weights are those the
+   design package asks for. */
+@font-face { font-family: 'Playfair Display'; font-style: normal; font-weight: 400 800; font-display: swap; src: url('/assets/fonts/playfair-display.woff2') format('woff2'); }
+@font-face { font-family: 'Playfair Display'; font-style: italic; font-weight: 400 800; font-display: swap; src: url('/assets/fonts/playfair-display-italic.woff2') format('woff2'); }
+@font-face { font-family: 'EB Garamond'; font-style: normal; font-weight: 400 700; font-display: swap; src: url('/assets/fonts/eb-garamond.woff2') format('woff2'); }
+@font-face { font-family: 'EB Garamond'; font-style: italic; font-weight: 400 700; font-display: swap; src: url('/assets/fonts/eb-garamond-italic.woff2') format('woff2'); }
+@font-face { font-family: 'Inter'; font-style: normal; font-weight: 400 700; font-display: swap; src: url('/assets/fonts/inter.woff2') format('woff2'); }
+@font-face { font-family: 'JetBrains Mono'; font-style: normal; font-weight: 400 600; font-display: swap; src: url('/assets/fonts/jetbrains-mono.woff2') format('woff2'); }
+@font-face { font-family: 'JetBrains Mono'; font-style: italic; font-weight: 400 600; font-display: swap; src: url('/assets/fonts/jetbrains-mono-italic.woff2') format('woff2'); }
