@@ -11,6 +11,18 @@
   ],
   "items": [
     {
+      "id": "https://oculussupra.org/signals/s-017-cisa-with-canadian-centre-cyber-security/",
+      "url": "https://oculussupra.org/signals/s-017-cisa-with-canadian-centre-cyber-security/",
+      "title": "Signal S-017 · The Alert Calls Them Super Intelligence and Prescribes Patching",
+      "summary": "CISA publishes a Cybersecurity Advisory with an AA product ID that names ARTEX, Cairn, PentAGI, HexStrike or Cyber Strike AI?",
+      "date_published": "2026-12-09T08:00:00.000Z",
+      "tags": [
+        "Signal",
+        "CM",
+        "Drift"
+      ]
+    },
+    {
       "id": "https://oculussupra.org/signals/s-016-metr-publishes-independent-assessment-that-ai/",
       "url": "https://oculussupra.org/signals/s-016-metr-publishes-independent-assessment-that-ai/",
       "title": "Signal S-016 · Seven Kinds of Evidence. Four Left No Results in the Public Report.",
