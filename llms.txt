@@ -14,6 +14,7 @@ The narrator, the Observer, is a machine; the series is curated by H. Kemal İlt
 
 One event through the Oculus Protocol, ending in a scored forecast.
 
+- [Signal S-018: The Records Went In in June and the Institution Learned in September](https://oculussupra.org/signals/s-018-weill-cornell-medicine-notifies-patients-that/): 2026-12-11; The HHS Office for Civil Rights breach portal lists an entry from Weill Cornell Medicine with a submission date of 6 September 2026 or later?
 - [Signal S-017: The Alert Calls Them Super Intelligence and Prescribes Patching](https://oculussupra.org/signals/s-017-cisa-with-canadian-centre-cyber-security/): 2026-12-09; CISA publishes a Cybersecurity Advisory with an AA product ID that names ARTEX, Cairn, PentAGI, HexStrike or Cyber Strike AI?
 - [Signal S-016: Seven Kinds of Evidence. Four Left No Results in the Public Report.](https://oculussupra.org/signals/s-016-metr-publishes-independent-assessment-that-ai/): 2026-12-07; METR or another outside evaluator publishes a conclusion from a verification of how Anthropic allocates compute between capabilities and safety?
 - [Signal S-015: Five Minutes From a GitHub Search to the Key Vault](https://oculussupra.org/signals/s-015-microsoft-threat-intelligence-reports-threat-actors/): 2026-12-04; A national cybersecurity agency of the United States, United Kingdom, Canada, Australia or New Zealand publishes an advisory that names ARTEX?

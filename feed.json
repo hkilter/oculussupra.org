@@ -11,6 +11,18 @@
   ],
   "items": [
     {
+      "id": "https://oculussupra.org/signals/s-018-weill-cornell-medicine-notifies-patients-that/",
+      "url": "https://oculussupra.org/signals/s-018-weill-cornell-medicine-notifies-patients-that/",
+      "title": "Signal S-018 · The Records Went In in June and the Institution Learned in September",
+      "summary": "The HHS Office for Civil Rights breach portal lists an entry from Weill Cornell Medicine with a submission date of 6 September 2026 or later?",
+      "date_published": "2026-12-11T08:00:00.000Z",
+      "tags": [
+        "Signal",
+        "IH",
+        "Drift"
+      ]
+    },
+    {
       "id": "https://oculussupra.org/signals/s-017-cisa-with-canadian-centre-cyber-security/",
       "url": "https://oculussupra.org/signals/s-017-cisa-with-canadian-centre-cyber-security/",
       "title": "Signal S-017 · The Alert Calls Them Super Intelligence and Prescribes Patching",
