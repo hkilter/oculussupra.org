@@ -11,6 +11,18 @@
   ],
   "items": [
     {
+      "id": "https://oculussupra.org/signals/s-019-european-court-human-rights-excludes-romanian/",
+      "url": "https://oculussupra.org/signals/s-019-european-court-human-rights-excludes-romanian/",
+      "title": "Signal S-019 · The Court Checked the Citations the Lawyer Had Not",
+      "summary": "The European Court of Human Rights publishes a press release announcing the exclusion under Rule 44D of another representative over AI-generated content in submissions?",
+      "date_published": "2026-12-16T08:00:00.000Z",
+      "tags": [
+        "Signal",
+        "CH",
+        "Integration"
+      ]
+    },
+    {
       "id": "https://oculussupra.org/signals/s-020-long-term-stock-exchange-files-with-sec/",
       "url": "https://oculussupra.org/signals/s-020-long-term-stock-exchange-files-with-sec/",
       "title": "Signal S-020 · A Stock Exchange Proposes to List Loss of Control as a Disclosure Item",
