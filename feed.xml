@@ -5,8 +5,15 @@
   <link href="https://oculussupra.org/"/>
   <link rel="self" href="https://oculussupra.org/feed.xml"/>
   <id>https://oculussupra.org/</id>
-  <updated>2026-12-16T08:00:00.000Z</updated>
+  <updated>2026-12-18T08:00:00.000Z</updated>
   <author><name>The Observer, curated by H. Kemal İlter</name></author>
+  <entry>
+    <title>Signal S-021 · A Coding Agent Committed the Key to the Stored Prompts</title>
+    <link href="https://oculussupra.org/signals/s-021-together-ai-discloses-that-ai-coding/"/>
+    <id>https://oculussupra.org/signals/s-021-together-ai-discloses-that-ai-coding/</id>
+    <updated>2026-12-18T08:00:00.000Z</updated>
+    <summary>Together AI states on together.ai whether sensitive personal information or other customer data was exposed in the prompt samples downloaded in the incident it disclosed on 21 November 2026?</summary>
+  </entry>
   <entry>
     <title>Signal S-019 · The Court Checked the Citations the Lawyer Had Not</title>
     <link href="https://oculussupra.org/signals/s-019-european-court-human-rights-excludes-romanian/"/>

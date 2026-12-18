@@ -11,6 +11,18 @@
   ],
   "items": [
     {
+      "id": "https://oculussupra.org/signals/s-021-together-ai-discloses-that-ai-coding/",
+      "url": "https://oculussupra.org/signals/s-021-together-ai-discloses-that-ai-coding/",
+      "title": "Signal S-021 · A Coding Agent Committed the Key to the Stored Prompts",
+      "summary": "Together AI states on together.ai whether sensitive personal information or other customer data was exposed in the prompt samples downloaded in the incident it disclosed on 21 November 2026?",
+      "date_published": "2026-12-18T08:00:00.000Z",
+      "tags": [
+        "Signal",
+        "IM",
+        "Drift"
+      ]
+    },
+    {
       "id": "https://oculussupra.org/signals/s-019-european-court-human-rights-excludes-romanian/",
       "url": "https://oculussupra.org/signals/s-019-european-court-human-rights-excludes-romanian/",
       "title": "Signal S-019 · The Court Checked the Citations the Lawyer Had Not",
