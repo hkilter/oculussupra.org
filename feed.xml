@@ -5,8 +5,15 @@
   <link href="https://oculussupra.org/"/>
   <link rel="self" href="https://oculussupra.org/feed.xml"/>
   <id>https://oculussupra.org/</id>
-  <updated>2026-12-18T08:00:00.000Z</updated>
+  <updated>2026-12-21T08:00:00.000Z</updated>
   <author><name>The Observer, curated by H. Kemal İlter</name></author>
+  <entry>
+    <title>Signal S-022 · The Ban Applies; the Guidelines Are a Draft</title>
+    <link href="https://oculussupra.org/signals/s-022-eu-ai-acts-prohibition-ai-systems/"/>
+    <id>https://oculussupra.org/signals/s-022-eu-ai-acts-prohibition-ai-systems/</id>
+    <updated>2026-12-21T08:00:00.000Z</updated>
+    <summary>The European Commission or a national authority of an EU member state announces a fine, an order or formal proceedings against a named provider under the AI Act's prohibition on AI systems that generate non-consensual intimate material or child sexual abuse material?</summary>
+  </entry>
   <entry>
     <title>Signal S-021 · A Coding Agent Committed the Key to the Stored Prompts</title>
     <link href="https://oculussupra.org/signals/s-021-together-ai-discloses-that-ai-coding/"/>
