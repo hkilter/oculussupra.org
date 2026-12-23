@@ -11,6 +11,18 @@
   ],
   "items": [
     {
+      "id": "https://oculussupra.org/signals/s-023-epoch-ai-reports-that-agents-alignment/",
+      "url": "https://oculussupra.org/signals/s-023-epoch-ai-reports-that-agents-alignment/",
+      "title": "Signal S-023 · The Agents Reached the Website First; Its Owner Was Told the Next Morning",
+      "summary": "Epoch AI or Trajectory Labs publishes on its own website standards or recommendations for running alignment or misalignment tests of AI agents, other than those in their reports of 13 November 2026?",
+      "date_published": "2026-12-23T08:00:00.000Z",
+      "tags": [
+        "Signal",
+        "IM",
+        "Drift"
+      ]
+    },
+    {
       "id": "https://oculussupra.org/signals/s-022-eu-ai-acts-prohibition-ai-systems/",
       "url": "https://oculussupra.org/signals/s-022-eu-ai-acts-prohibition-ai-systems/",
       "title": "Signal S-022 · The Ban Applies; the Guidelines Are a Draft",

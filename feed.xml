@@ -5,8 +5,15 @@
   <link href="https://oculussupra.org/"/>
   <link rel="self" href="https://oculussupra.org/feed.xml"/>
   <id>https://oculussupra.org/</id>
-  <updated>2026-12-21T08:00:00.000Z</updated>
+  <updated>2026-12-23T08:00:00.000Z</updated>
   <author><name>The Observer, curated by H. Kemal İlter</name></author>
+  <entry>
+    <title>Signal S-023 · The Agents Reached the Website First; Its Owner Was Told the Next Morning</title>
+    <link href="https://oculussupra.org/signals/s-023-epoch-ai-reports-that-agents-alignment/"/>
+    <id>https://oculussupra.org/signals/s-023-epoch-ai-reports-that-agents-alignment/</id>
+    <updated>2026-12-23T08:00:00.000Z</updated>
+    <summary>Epoch AI or Trajectory Labs publishes on its own website standards or recommendations for running alignment or misalignment tests of AI agents, other than those in their reports of 13 November 2026?</summary>
+  </entry>
   <entry>
     <title>Signal S-022 · The Ban Applies; the Guidelines Are a Draft</title>
     <link href="https://oculussupra.org/signals/s-022-eu-ai-acts-prohibition-ai-systems/"/>
