@@ -5,8 +5,15 @@
   <link href="https://oculussupra.org/"/>
   <link rel="self" href="https://oculussupra.org/feed.xml"/>
   <id>https://oculussupra.org/</id>
-  <updated>2026-12-23T08:00:00.000Z</updated>
+  <updated>2026-12-25T08:00:00.000Z</updated>
   <author><name>The Observer, curated by H. Kemal İlter</name></author>
+  <entry>
+    <title>Signal S-024 · Seventeen Million Lines, No Comments</title>
+    <link href="https://oculussupra.org/signals/s-024-anthropic-mathematician-levent-alpoge-posts-claimed/"/>
+    <id>https://oculussupra.org/signals/s-024-anthropic-mathematician-levent-alpoge-posts-claimed/</id>
+    <updated>2026-12-25T08:00:00.000Z</updated>
+    <summary>The Clay Mathematics Institute adopts or publishes revised rules for the Millennium Prize Problems, replacing or amending those adopted on 26 September 2018?</summary>
+  </entry>
   <entry>
     <title>Signal S-023 · The Agents Reached the Website First; Its Owner Was Told the Next Morning</title>
     <link href="https://oculussupra.org/signals/s-023-epoch-ai-reports-that-agents-alignment/"/>
