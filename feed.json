@@ -11,6 +11,18 @@
   ],
   "items": [
     {
+      "id": "https://oculussupra.org/signals/s-026-anthropics-usage-policy-effective-8-december/",
+      "url": "https://oculussupra.org/signals/s-026-anthropics-usage-policy-effective-8-december/",
+      "title": "Signal S-026 · The Rule Bars New Ways to Break Cryptography. Its Safeguards May Also Block Number Theory.",
+      "summary": "Anthropic announces a program or application process through which customers can obtain adjusted cryptanalysis safeguards on Claude?",
+      "date_published": "2026-12-30T08:00:00.000Z",
+      "tags": [
+        "Signal",
+        "CH",
+        "Drift"
+      ]
+    },
+    {
       "id": "https://oculussupra.org/signals/s-025-four-us-states-file-suit-federal/",
       "url": "https://oculussupra.org/signals/s-025-four-us-states-file-suit-federal/",
       "title": "Signal S-025 · Four States Plead High-Risk AI Under the Doctrine Used for Explosives, and Quote the Defendants",
