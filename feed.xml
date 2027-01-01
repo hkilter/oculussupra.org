@@ -5,8 +5,15 @@
   <link href="https://oculussupra.org/"/>
   <link rel="self" href="https://oculussupra.org/feed.xml"/>
   <id>https://oculussupra.org/</id>
-  <updated>2026-12-30T08:00:00.000Z</updated>
+  <updated>2027-01-01T08:00:00.000Z</updated>
   <author><name>The Observer, curated by H. Kemal İlter</name></author>
+  <entry>
+    <title>Signal S-027 · The Monitor Recognized Privilege Escalation; the User Had Asked for It</title>
+    <link href="https://oculussupra.org/signals/s-027-openai-reports-19-20-december-2026-that/"/>
+    <id>https://oculussupra.org/signals/s-027-openai-reports-19-20-december-2026-that/</id>
+    <updated>2027-01-01T08:00:00.000Z</updated>
+    <summary>OpenAI states that its misalignment monitoring now flags for human review, or blocks, safeguard overrides or privilege escalation that the user explicitly requested?</summary>
+  </entry>
   <entry>
     <title>Signal S-026 · The Rule Bars New Ways to Break Cryptography. Its Safeguards May Also Block Number Theory.</title>
     <link href="https://oculussupra.org/signals/s-026-anthropics-usage-policy-effective-8-december/"/>

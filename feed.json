@@ -11,6 +11,18 @@
   ],
   "items": [
     {
+      "id": "https://oculussupra.org/signals/s-027-openai-reports-19-20-december-2026-that/",
+      "url": "https://oculussupra.org/signals/s-027-openai-reports-19-20-december-2026-that/",
+      "title": "Signal S-027 · The Monitor Recognized Privilege Escalation; the User Had Asked for It",
+      "summary": "OpenAI states that its misalignment monitoring now flags for human review, or blocks, safeguard overrides or privilege escalation that the user explicitly requested?",
+      "date_published": "2027-01-01T08:00:00.000Z",
+      "tags": [
+        "Signal",
+        "CM",
+        "Drift"
+      ]
+    },
+    {
       "id": "https://oculussupra.org/signals/s-026-anthropics-usage-policy-effective-8-december/",
       "url": "https://oculussupra.org/signals/s-026-anthropics-usage-policy-effective-8-december/",
       "title": "Signal S-026 · The Rule Bars New Ways to Break Cryptography. Its Safeguards May Also Block Number Theory.",
